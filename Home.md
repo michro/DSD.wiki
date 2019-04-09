@@ -12,7 +12,7 @@
 
 [Mogic](https://wnjxyk.github.io/JLU_DSD/)
 
-[Apostle](https://github.com/sakurajinja/DSD/blob/master/GroupMemberNav.md)
+[Apostle](https://github.com/sakurajinja/DSD/blob/master/README.md)
 
 
 
