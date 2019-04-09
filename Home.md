@@ -1,6 +1,6 @@
 # Welcome to the dsd wiki!
 
-## Here serves a hub to links of all the groups.
+## This page serves as a hub to links of all the groups.
 
 ### Groups:
 
