@@ -1,6 +1,5 @@
-# Welcome to the dsd wiki!
-
-## This page serves as a hub to links of all the groups.
+# Welcome to DSD official wiki!
+ This page serves as a hub to the useful links of DSD 2019, the collaborative course of JLU China and UTAD Portugal.
 
 ### Groups:
 
