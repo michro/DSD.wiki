@@ -14,6 +14,12 @@
 
 [Apostle](https://github.com/sakurajinja/DSD/blob/master/README.md)
 
+### Documents:
+
+[Requirement Specificiation]()
+
+[Design Specification](https://github.com/lyj3516/groupdb.github.io/blob/master/DSD/SDS_For_ALL_V1.2_190416.docx)
+
 
 
 
