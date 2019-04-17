@@ -5,7 +5,7 @@
 
 [Beauty and the Beast](https://jlutaqcs.github.io/Beauty-and-the-Beast/)
 
-[Learning Ducks](https://learningducks.github.io/index.html)
+[Learning Ducks](https://learningducks.github.io/DSD2019/index.html#)
 
 [Double Bloom](https://lyj3516.github.io/groupdb.github.io/)
 
