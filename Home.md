@@ -7,9 +7,11 @@
 
 [Paranoid Android](https://captionwwaterfall.github.io/Paranoid-Android/ParaA.html)
 
-[Team 3]()
+[](https://binarydoodles.github.io/)
 
-[Team 4]()
+[Team 3](https://vineash.github.io/DSD-Website/page/pigeon-farm.html)
+
+[Team 4](https://loganzhang1.github.io/)
 
 
 ### Documents:
