@@ -5,7 +5,7 @@
 
 [#include "all.h"](https://afate123.github.io/)
 
-[Paranoid Android](https://captionwwaterfall.github.io/Paranoid-Android/ParaA.html)
+[Joy Division](https://captionwwaterfall.github.io/Paranoid-Android/ParaA.html)
 
 [Binary Doodles](https://binarydoodles.github.io/)
 
