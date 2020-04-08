@@ -16,7 +16,9 @@
 [Hiya](https://she-xj.github.io/)
 
 ### Module Distribution
-* #include All.h **Alogorithm**
+* #include All.h 
+***
+**Alogorithm**
 * Joy Division **Map**
 * Binary Doodles **Server**
 * Pigeon Farm **Wi-Fi Fingerprint**
