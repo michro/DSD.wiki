@@ -20,7 +20,7 @@
 ***
 
 ### Module Distribution
-* #include All.h ---**Alogorithm**
+* #include All.h ---**Algorithm**
 * Joy Division ---**Map**
 * Binary Doodles ---**Server**
 * Pigeon Farm ---**Wi-Fi Fingerprint**
