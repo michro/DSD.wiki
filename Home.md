@@ -5,17 +5,17 @@
 
 ### Team Pages: 
 
-[#include "all.h"](https://afate123.github.io/)
+* [#include "all.h"](https://afate123.github.io/)
 
-[Joy Division](https://captionwwaterfall.github.io/Paranoid-Android/ParaA.html)
+* [Joy Division](https://captionwwaterfall.github.io/Paranoid-Android/ParaA.html)
 
-[Binary Doodles](https://binarydoodles.github.io/)
+* [Binary Doodles](https://binarydoodles.github.io/)
 
-[Pigeon Farm](https://vineash.github.io/JLU_DSD/)
+* [Pigeon Farm](https://vineash.github.io/JLU_DSD/)
 
-[Minimum Debug](https://loganzhang1.github.io/)
+* [Minimum Debug](https://loganzhang1.github.io/)
 
-[Hiya](https://she-xj.github.io/)
+* [Hiya](https://she-xj.github.io/)
 
 ***
 
@@ -30,11 +30,11 @@
 ***
 
 ### Documents:
-[Calendar](https://github.com/michro/DSD2020/blob/master/Calendar.docx)
+* [Calendar](https://github.com/michro/DSD2020/blob/master/Calendar.docx)
 
-[Evaluation]()
+* [Evaluation]()
 
-[Requirement Specificiation]()
+* [Requirement Specificiation]()
 
 [](https://)
 
