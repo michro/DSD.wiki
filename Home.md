@@ -19,13 +19,13 @@
 
 ***
 
-### Module Distribution
-* #include All.h ---**Algorithm**
-* Joy Division ---**Map**
-* Binary Doodles ---**Server**
-* Pigeon Farm ---**Wi-Fi Fingerprint**
-* Minimum Debug ---**Database**
-* Hiya ---**Client**
+### Task Assignments
+* #include All.h ---**Algorithm**---**RA unification**
+* Joy Division ---**Map**---**SD unification**
+* Binary Doodles ---**Server**---**Code unification**
+* Pigeon Farm ---**Wi-Fi Fingerprint**---**IS unification**
+* Minimum Debug ---**Database**---**TR unification**
+* Hiya ---**Client**---**Meeting organization**
 
 ***
 
