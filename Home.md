@@ -25,13 +25,13 @@ This page serves as a hub to the useful links of DSD, currently the collaborativ
 ***
 
 ### Documents:
-* [Calendar](https://github.com/michro/DSD2020/blob/master/Calendar2020.docx)
+* [Calendar](https://github.com/michro/DSDPublic/blob/master/Calendar2020.docx)
 
 Lab course (pink) on Wed. afternoon;
 
 Offline course with Q&A on Fri. afternoon.
 
-* [Evaluation](https://github.com/michro/DSD2020/blob/master/EvaluationForms.xlsx)
+* [Evaluation Forms](https://github.com/michro/DSDPublic/blob/master/EvaluationForms_W_Teamname_StudentName.xlsx)
 
 Naming convention: Evaluation_W_ID_Name.xlsx;
 
@@ -47,7 +47,7 @@ Team sheet for pm;
 
 Overall sheet for supervisor.
 
-* [Student CV template](https://github.com/michro/DSD2020/blob/master/DistributedTeamStudentCVTemplate.docx)
+* [Student CV template](https://github.com/michro/DSDPublic/blob/master/StudentCVTemplate.docx)
 
 Naming convention: CV_ID_Name.xlsx;
 
