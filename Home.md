@@ -4,17 +4,22 @@ This page serves as a hub to the useful links of DSD, currently the collaborativ
 
 ***
 
-## Candidate Projects
-1. Indoor Positioning via Wi-Fi Finger Print
-1. Intelligent Light Control in Classrooms
-1. Scoliosis Detection via X-ray Photo Recognition
-1. Online Medicine Sales Management System
-1. Healthcare Information Integration Platform
+## Project
+
+* Scoliosis Detection via X-ray Photo Recognition
+
 
 
 ### Team Pages: 
 
-* []()
+* [Huludao](https://adventurousdream.github.io/index.html)
+* [Valhalla](https://chenkaima.github.io/DSD-1-Server/)
+* [HT](https://github.com/WorkingOnCS/DSDPublic/blob/gh-pages/index.md)
+* [name_unknown](https://sailgaosai.github.io/ALC-device/)
+* [Popcorn](https://eeerinn.github.io/)
+* [LuckyDogs](https://github.com/xjyy/ALC-control/)
+
+
 
 ***
 
