@@ -17,7 +17,7 @@ This page serves as a hub to the useful links of DSD, currently the collaborativ
 * [HT](https://github.com/WorkingOnCS/DSDPublic/blob/gh-pages/index.md)
 * [name_unknown](https://sailgaosai.github.io/ALC-device/)
 * [Popcorn](https://eeerinn.github.io/)
-* [LuckyDogs](https://github.com/xjyy/ALC-control/)
+* [LuckyDogs](https://xjyy.github.io/ALC-control/)
 
 
 
