@@ -7,7 +7,7 @@ This page serves as a hub to the useful links of DSD, currently the collaborativ
 ## Project
 
 * Scoliosis Detection via X-ray Photo Recognition
-
+![Project Gantt](https://github.com/michro/DSDPublic/blob/master/gantt.png)
 
 
 ### Team Pages: 
@@ -59,6 +59,13 @@ Naming convention: CV_ID_Name.xlsx;
 > ID, 8 digit for student ID number such as 20171101;
 
 > Name, a string for student name such as RuiZHANG.
+
+* [Requirement Analysis (RA) Template](https://github.com/michro/DSDPublic/blob/master/RA_Example.docx)
+> RA is supposed to be delivered by the end of Week 2, according to the gantt.
+> Document about RA from each team should be united into 1.
+> The united RA document should be confirmed by the customer.
+* [System Design (SD) Template](https://github.com/michro/DSDPublic/blob/master/SDS_Template.docx)
+* [Interface Specification (IS) Template](https://github.com/michro/DSDPublic/blob/master/IS_Template.docx)
 
 
 
