@@ -7,6 +7,7 @@ This page serves as a hub to the useful links of DSD, currently the collaborativ
 ## Project
 
 * Scoliosis Detection via X-ray Photo Recognition
+
 ![Project Gantt](https://github.com/michro/DSDPublic/blob/master/gantt.png)
 
 
@@ -14,18 +15,21 @@ This page serves as a hub to the useful links of DSD, currently the collaborativ
 
 * [Huludao](https://adventurousdream.github.io/index.html)
 * [Valhalla](https://chenkaima.github.io/DSD-1-Server/)
-* [HT](https://github.com/WorkingOnCS/DSDPublic/blob/gh-pages/index.md)
-* [name_unknown](https://sailgaosai.github.io/ALC-device/)
+* [Happiness](https://github.com/WorkingOnCS/DSDPublic/blob/gh-pages/index.md)
+* [N/A](https://sailgaosai.github.io/ALC-device/)
 * [Popcorn](https://eeerinn.github.io/)
-* [LuckyDogs](https://xjyy.github.io/ALC-control/)
-
-
+* [Lucky Dogs](https://xjyy.github.io/ALC-control/)
 
 ***
 
 ### Task Assignments
 
-* 
+* Algorithm 1: Valhalla
+* Server: Happiness
+* Android Client: N/A
+* Algorithm 2: Popcorn
+* Algorithm 3: Lucky Dogs
+* Web (B/S) Client: Gourd Island
 
 ***
 
@@ -46,11 +50,13 @@ Naming convention: Evaluation_W_ID_Name.xlsx;
 
 > Name, a string for student name such as RuiZHANG;
 
-Member sheet for everyone;
+For example, Evaluation_3_20020101_RuiZHANG.xlsx.
 
-Team sheet for pm;
+> Member sheet for everyone;
 
-Overall sheet for supervisor.
+> Team sheet for pm;
+
+> Overall sheet for supervisor.
 
 * [Student CV template](https://github.com/michro/DSDPublic/blob/master/StudentCVTemplate.docx)
 
@@ -62,9 +68,13 @@ Naming convention: CV_ID_Name.xlsx;
 
 * [Requirement Analysis (RA) Template](https://github.com/michro/DSDPublic/blob/master/RA_Example.docx)
 > RA is supposed to be delivered by the end of Week 2, according to the gantt.
+
 > Document about RA from each team should be united into 1.
+
 > The united RA document should be confirmed by the customer.
+
 * [System Design (SD) Template](https://github.com/michro/DSDPublic/blob/master/SDS_Template.docx)
+
 * [Interface Specification (IS) Template](https://github.com/michro/DSDPublic/blob/master/IS_Template.docx)
 
 
