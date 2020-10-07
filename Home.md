@@ -14,9 +14,9 @@ This page serves as a hub to the useful links of DSD, currently the collaborativ
 ### Team Pages: 
 
 * [Huludao](https://adventurousdream.github.io/index.html)
-* [Valhalla](https://chenkaima.github.io/DSD-1-Server/)
+* [Dog-ray](https://chenkaima.github.io/DSD-1-Server/)
 * [Happiness](https://github.com/WorkingOnCS/DSDPublic/blob/gh-pages/index.md)
-* [N/A](https://sailgaosai.github.io/ALC-device/)
+* [Lengends](https://sailgaosai.github.io/ALC-device/)
 * [Popcorn](https://eeerinn.github.io/)
 * [Lucky Dogs](https://xjyy.github.io/ALC-control/)
 
@@ -24,9 +24,9 @@ This page serves as a hub to the useful links of DSD, currently the collaborativ
 
 ### Task Assignments
 
-* Algorithm 1: Valhalla
+* Algorithm 1: Dog-ray
 * Server: Happiness
-* Android Client: N/A
+* Android Client: Lengends
 * Algorithm 2: Popcorn
 * Algorithm 3: Lucky Dogs
 * Web (B/S) Client: Gourd Island
