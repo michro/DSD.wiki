@@ -16,7 +16,7 @@ This page serves as a hub to the useful links of DSD, currently the collaborativ
 * [Huludao](https://adventurousdream.github.io/index.html)
 * [Dog-ray](https://chenkaima.github.io/DSD_Dog-Ray_Algorithm1/)
 * [Happiness](https://sjzdwk.github.io/)
-* [Lengends](https://sailgaosai.github.io/ALC-device/)
+* [Lengends](https://sailgaosai.github.io/DSD_League_of_Legends_Android/)
 * [Popcorn](https://eeerinn.github.io/)
 * [Lucky Dogs](https://xjyy.github.io/ALC-control/)
 
