@@ -14,6 +14,14 @@ In nonstructural scoliosis, the spine works normally but looks curved. In struct
 
 ## Team links
 
-[Team 1]()
+Here are the links to the Chinese teams that you may like to visit... It may have something you would like to know...
 
+[TeaParty](https://github.com/Teagrus/DSDTeaParty)
 
+[Healthy Spine](https://github.com/fairybamboo/healthy-spine)
+
+[TBA](https://github.com/LLily0703/DCD-scoliosis-analysis)
+
+[Friendly](https://github.com/injadlu/friendly-DSD-project)
+
+[TBA2](https://github.com/GritCS/DistrubuteComputerSystemProject)
