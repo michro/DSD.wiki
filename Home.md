@@ -20,8 +20,8 @@ Here are the links to the Chinese teams that you may like to visit... It may hav
 
 [Healthy Spine](https://github.com/fairybamboo/healthy-spine)
 
-[TBA](https://github.com/LLily0703/DCD-scoliosis-analysis)
+[Healer](https://github.com/LLily0703/DCD-scoliosis-analysis)
 
 [Friendly](https://github.com/injadlu/friendly-DSD-project)
 
-[TBA2](https://github.com/GritCS/DistrubuteComputerSystemProject)
+[Lizard](https://github.com/GritCS/DistrubuteComputerSystemProject)
