@@ -24,4 +24,10 @@ Here are the links to the Chinese teams that you may like to visit... It may hav
 
 [Friendly](https://github.com/injadlu/friendly-DSD-project)
 
-[Lizard](https://github.com/GritCS/DistrubuteComputerSystemProject)
+[Lizard](https://github.com/GritCS/DSP_Team)
+
+[ePro]()
+
+[HIC]()
+
+[Straw Hat Hackers]()
