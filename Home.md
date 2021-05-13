@@ -28,6 +28,6 @@ Here are the links to the Chinese teams that you may like to visit... It may hav
 
 [ePro]()
 
-[HIC]()
+[HIC](https://github.com/RuiFilipe97/HIC)
 
 [Straw Hat Hackers]()
