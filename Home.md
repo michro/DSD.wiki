@@ -11,9 +11,9 @@ Students will get tegother from Jilin University and University of Tras-os-Monte
 
 ## Team sites
 
-* [team1](https://snowsmihoyo.github.io/DSD_project/)
-* [team2](?)
-* [team3](?)
+* [AI](https://snowsmihoyo.github.io/DSD_project/)
+* [dbest](https://www.notion.so/DSD-DBest-Ub-qua-f07204b378b64a808e086c0aa44ed27a)
+* [Dream Weaver](https://dreamweaverdsd.github.io/DSD/)
 * [team4](?)
 * [team5](?)
 * [team6](?)
