@@ -21,4 +21,7 @@ Students will get tegother from Jilin University and University of Tras-os-Monte
 
 ***
 ## Agenda and Milestones
+[Calendar 2023 in pdf](https://github.com/michro/DSD/blob/fbfffbce1ffe1a65abc483b6da931d37942e02de/Calendar2023.pdf)
+
+
 
