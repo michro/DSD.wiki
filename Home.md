@@ -14,6 +14,11 @@ Students will get tegother from Jilin University and University of Tras-os-Monte
 * [AI](https://snowsmihoyo.github.io/DSD_project/)
 * [dbest](https://www.notion.so/DSD-DBest-Ub-qua-f07204b378b64a808e086c0aa44ed27a)
 * [Dream Weaver](https://dreamweaverdsd.github.io/DSD/)
-* [team4](?)
-* [team5](?)
+* [PIrates](https://atoposyz.github.io)
+* [mvps](https://github.com/ubicom-dsd-2023/dsd_mvps)
 * [team6](?)
+
+
+***
+## Agenda and Milestones
+
