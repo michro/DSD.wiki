@@ -16,7 +16,7 @@ Students will get tegother from Jilin University and University of Tras-os-Monte
 * [Dream Weaver](https://dreamweaverdsd.github.io/DSD/)
 * [PIrates](https://atoposyz.github.io)
 * [mvps](https://github.com/ubicom-dsd-2023/dsd_mvps)
-* [Anonymous](https://hocriser01.github.io/DSD_Server/)
+* [GenShin-Impact](https://hocriser01.github.io/DSD_Server/)
 
 
 ***
