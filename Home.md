@@ -11,10 +11,10 @@ Students will get tegother from Jilin University and University of Tras-os-Monte
 
 ## Team sites
 
-* [1](https://github.com/joki-sr/Distributed_system_development)
-* [?](https://)
-* [?](https://)
-* [?](https://)
+* [A](https://github.com/joki-sr/Distributed_system_development)
+* [B](https://github.com/Gutsccc/Distributed_system_development)
+* [C](https://github.com/cantilenattt/Distributed_system_development)
+* [ArticuChic](https://github.com/shcw0405/ArticuChic_DSD)
 
 
 
