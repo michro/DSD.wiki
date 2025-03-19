@@ -2,7 +2,7 @@
 
 Welcome to DSD 2025!
 
-We will do a human motione prediction system based on sensors and roseberry Pi.
+We will do a human gait data collection, analysis and recommendation system via multiple sensors.
 
 Students will get tegother from Jilin University and University of Tras-os-Montes and Alto Douro, and form teams to develop the system.
 
