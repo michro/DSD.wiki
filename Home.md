@@ -13,7 +13,7 @@ Students will get tegother from Jilin University and University of Tras-os-Monte
 
 * [Smart Stride](https://joki-sr.github.io/SmartStride/)
 * [Pink Pig](https://dollybogen.github.io/Group_website/)
-* [Water](https://github.com/cantilenattt/Distributed_system_development)
+* [Water](https://cantilenattt.github.io/Distributed_system_development/)
 * [ArticuChic](https://shcw0405.github.io/ArticuChic_Page/)
 
 
